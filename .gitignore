@@ -1,0 +1,31 @@
+# Case data. This repository is public, so files that list individual cases stay out of it
+# (see "Data and privacy" in README.md). update_data.py writes everything in data/ except location_coords.csv.
+/data/*
+!/data/location_coords.csv
+/records/
+*.sqlite
+*.sqlite-*
+/crimelog_*.csv
+
+# Earlier versions, kept locally for reference
+/archive/
+
+# shinyapps.io account details
+/rsconnect/
+
+# R and RStudio
+.RData
+.RDataTmp
+.Rhistory
+.Rapp.history
+.Renviron
+.Rproj.user/
+*_cache/
+
+# Python
+__pycache__/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
